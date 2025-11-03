@@ -4,7 +4,7 @@ type = string
 }
 
 variable "root_region_name" {
- description = "This will give the project region." 
+ description = "This implies to project region." 
  type = string
 }
 
